@@ -1,0 +1,8 @@
+G:\GLTG\Providers\MiMsProvider\MiMsProvider\obj\Debug\MiMsProvider.Resources.resources
+G:\GLTG\Providers\MiMsProvider\MiMsProvider\obj\Debug\MiMsProvider.vbproj.GenerateResource.Cache
+G:\GLTG\Providers\MiMsProvider\MiMsProvider\bin\Debug\MiMsProvider.dll
+G:\GLTG\Providers\MiMsProvider\MiMsProvider\bin\Debug\MiMsProvider.pdb
+G:\GLTG\Providers\MiMsProvider\MiMsProvider\bin\Debug\MiMsProvider.xml
+G:\GLTG\Providers\MiMsProvider\MiMsProvider\obj\Debug\MiMsProvider.dll
+G:\GLTG\Providers\MiMsProvider\MiMsProvider\obj\Debug\MiMsProvider.xml
+G:\GLTG\Providers\MiMsProvider\MiMsProvider\obj\Debug\MiMsProvider.pdb

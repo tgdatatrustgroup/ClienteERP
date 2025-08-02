@@ -1,0 +1,41 @@
+﻿LetraRegistro {
+    font-size: 12px;
+    font-family: Verdana, sans-serif;
+}
+
+.LetraObligatorio {
+    font-size: 12px;
+    font-family: Verdana, sans-serif;
+    color: red;
+}
+
+.LetraGrabado {
+    font-size: 12px;
+    font-family: Verdana, sans-serif;
+    color: blue;
+}
+
+.panelTransp {
+    background-color: rgba(0,170,255,0.4);
+}
+
+.paneltitulo {
+    font-size: 14px;
+    font-family: Verdana, sans-serif;
+    color: white;
+}
+
+.miVrtcalCenter {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 2px solid silver;
+    margin: 5px;
+}
+
+.titulosAsig {
+    font-size: 14px;
+    font-family: Verdana, sans-serif;
+    color: white;
+    text-align: center;
+}

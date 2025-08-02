@@ -1,0 +1,4931 @@
+﻿<?xml version="1.0"?>
+<doc>
+<assembly>
+<name>
+AdminERP
+</name>
+</assembly>
+<members>
+<member name="T:AdminERP.My.Resources.Resources">
+<summary>
+  A strongly-typed resource class, for looking up localized strings, etc.
+</summary>
+</member>
+<member name="P:AdminERP.My.Resources.Resources.ResourceManager">
+<summary>
+  Returns the cached ResourceManager instance used by this class.
+</summary>
+</member>
+<member name="P:AdminERP.My.Resources.Resources.Culture">
+<summary>
+  Overrides the current thread's CurrentUICulture property for all
+  resource lookups using this strongly typed resource class.
+</summary>
+</member>
+<member name="F:AdminERP.frmActvarUsrio._RadAjaxManager1">
+<summary>
+Control RadAjaxManager1.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmActvarUsrio._lbl_Titulo">
+<summary>
+Control lbl_Titulo.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmActvarUsrio._RadSplitter2">
+<summary>
+Control RadSplitter2.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmActvarUsrio._RadPane1">
+<summary>
+Control RadPane1.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmActvarUsrio._Rdg_Usrios">
+<summary>
+Control Rdg_Usrios.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmActvarUsrio._Wnd_MdfcarPwd">
+<summary>
+Control Wnd_MdfcarPwd.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmActvarUsrio._Wnd_MdfcarPwdInner">
+<summary>
+Control Wnd_MdfcarPwdInner.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmActvarUsrio._hfl_CUsrioPwd">
+<summary>
+Control hfl_CUsrioPwd.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmActvarUsrio._lbl_TitCmbiarPwd">
+<summary>
+Control lbl_TitCmbiarPwd.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmActvarUsrio._Table4">
+<summary>
+Control Table4.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmActvarUsrio._tbx_NvoPwd">
+<summary>
+Control tbx_NvoPwd.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmActvarUsrio._rfv_NvoPwd">
+<summary>
+Control rfv_NvoPwd.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmActvarUsrio._tbx_CNvoPwd">
+<summary>
+Control tbx_CNvoPwd.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmActvarUsrio._rfv_CNvoPwd">
+<summary>
+Control rfv_CNvoPwd.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmActvarUsrio._cmv_NvoPwd">
+<summary>
+Control cmv_NvoPwd.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmActvarUsrio._btn_CmbiarPwd">
+<summary>
+Control btn_CmbiarPwd.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmActvarUsrio._btn_CnclarCPwd">
+<summary>
+Control btn_CnclarCPwd.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmActvarUsrio._lbl_ErrorMdfcarPwd">
+<summary>
+Control lbl_ErrorMdfcarPwd.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmActvarUsrio._lbl_OkMdfcarPwd">
+<summary>
+Control lbl_OkMdfcarPwd.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmActvarUsrio._vsm_CmbiarPwd">
+<summary>
+Control vsm_CmbiarPwd.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmActvarUsrio._Wnd_ActvarUsrio">
+<summary>
+Control Wnd_ActvarUsrio.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmActvarUsrio._Wnd_ActvarUsrioInner">
+<summary>
+Control Wnd_ActvarUsrioInner.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmActvarUsrio._hfl_CUsrioActvar">
+<summary>
+Control hfl_CUsrioActvar.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmActvarUsrio._lbl_TitActvarUsrio">
+<summary>
+Control lbl_TitActvarUsrio.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmActvarUsrio._Table1">
+<summary>
+Control Table1.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmActvarUsrio._btn_ActvarUsrio">
+<summary>
+Control btn_ActvarUsrio.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmActvarUsrio._btn_CnclarActvarUsrio">
+<summary>
+Control btn_CnclarActvarUsrio.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmActvarUsrio._lbl_ErrorActvarUsrio">
+<summary>
+Control lbl_ErrorActvarUsrio.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmActvarUsrio._lbl_OkActvarUsrio">
+<summary>
+Control lbl_OkActvarUsrio.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmActvarUsrio._SqlD_Usrios">
+<summary>
+Control SqlD_Usrios.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._RAMproxy1">
+<summary>
+Control RAMproxy1.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._RadAjaxLoadingPanel1">
+<summary>
+Control RadAjaxLoadingPanel1.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._lbl_Titulo">
+<summary>
+Control lbl_Titulo.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._rsp_OpcnesAtmtcas">
+<summary>
+Control rsp_OpcnesAtmtcas.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._rpneSprior">
+<summary>
+Control rpneSprior.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._dvRBton">
+<summary>
+Control dvRBton.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Cmb_Clntes">
+<summary>
+Control Cmb_Clntes.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._cmb_Opcnes">
+<summary>
+Control cmb_Opcnes.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._BtnCnsltarOp">
+<summary>
+Control BtnCnsltarOp.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._rsp_dvsion">
+<summary>
+Control rsp_dvsion.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._rpneMddle">
+<summary>
+Control rpneMddle.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._RadSplitter2">
+<summary>
+Control RadSplitter2.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._RadCnfgrarPnles">
+<summary>
+Control RadCnfgrarPnles.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._RadSlidingZone1">
+<summary>
+Control RadSlidingZone1.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._RSPCnfgrarPnles">
+<summary>
+Control RSPCnfgrarPnles.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._tbl_Cnfgrcion">
+<summary>
+Control tbl_Cnfgrcion.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._rtb_TtloOpcion">
+<summary>
+Control rtb_TtloOpcion.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._rfv_Ttlo">
+<summary>
+Control rfv_Ttlo.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._rtb_Dvdda">
+<summary>
+Control rtb_Dvdda.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._rtb_NmroDvsnes">
+<summary>
+Control rtb_NmroDvsnes.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._rsw_PrsntcionGrlla">
+<summary>
+Control rsw_PrsntcionGrlla.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._rsw_MnjaTabs">
+<summary>
+Control rsw_MnjaTabs.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._rsw_TpoEdcion">
+<summary>
+Control rsw_TpoEdcion.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._rsw_DvsionPntlla">
+<summary>
+Control rsw_DvsionPntlla.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Cmb_GrposPnles">
+<summary>
+Control Cmb_GrposPnles.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Ctv_GrposPnles">
+<summary>
+Control Ctv_GrposPnles.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Img_GPnelSlccndo">
+<summary>
+Control Img_GPnelSlccndo.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._rsw_MstraRsmen">
+<summary>
+Control rsw_MstraRsmen.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._btn_GrbarIncial">
+<summary>
+Control btn_GrbarIncial.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._lbl_ErrorTtlo">
+<summary>
+Control lbl_ErrorTtlo.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._lbl_OkTtlo">
+<summary>
+Control lbl_OkTtlo.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._vsm_Ttlo">
+<summary>
+Control vsm_Ttlo.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._RadPane1">
+<summary>
+Control RadPane1.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Dv_Tabs">
+<summary>
+Control Dv_Tabs.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._RadTabs">
+<summary>
+Control RadTabs.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._RMP_Tabs">
+<summary>
+Control RMP_Tabs.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._RPV_Dvsnes">
+<summary>
+Control RPV_Dvsnes.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Label3">
+<summary>
+Control Label3.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Dv_Dvsnes">
+<summary>
+Control Dv_Dvsnes.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Rdg_Dvsnes">
+<summary>
+Control Rdg_Dvsnes.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._RPV_Pnles">
+<summary>
+Control RPV_Pnles.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._hfl_CdgoBton">
+<summary>
+Control hfl_CdgoBton.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Label2">
+<summary>
+Control Label2.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Dv_Pnles">
+<summary>
+Control Dv_Pnles.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Dv_GrpoPnelIzqrdo">
+<summary>
+Control Dv_GrpoPnelIzqrdo.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._lbl_PnelIzqrdo">
+<summary>
+Control lbl_PnelIzqrdo.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._tblPnelIzqrdo">
+<summary>
+Control tblPnelIzqrdo.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Rtb_TtloPI">
+<summary>
+Control Rtb_TtloPI.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Rnb_AnchoPI">
+<summary>
+Control Rnb_AnchoPI.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Rnb_AnchoMxmoPI">
+<summary>
+Control Rnb_AnchoMxmoPI.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Rsw_EsFjoPI">
+<summary>
+Control Rsw_EsFjoPI.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Rcp_ClorBckgroundPI">
+<summary>
+Control Rcp_ClorBckgroundPI.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Rcb_VstaPI">
+<summary>
+Control Rcb_VstaPI.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Rcb_CmposVstaPI">
+<summary>
+Control Rcb_CmposVstaPI.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Rcb_CmposFltroVstaPI">
+<summary>
+Control Rcb_CmposFltroVstaPI.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Rsw_TneBtnesPI">
+<summary>
+Control Rsw_TneBtnesPI.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Rtb_BtnesPI">
+<summary>
+Control Rtb_BtnesPI.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._hfl_TbPI">
+<summary>
+Control hfl_TbPI.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Dv_PnePI">
+<summary>
+Control Dv_PnePI.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._lbl_lstaBtnesPI">
+<summary>
+Control lbl_lstaBtnesPI.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Rdg_BtnesPI">
+<summary>
+Control Rdg_BtnesPI.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Dv_GPnelPI">
+<summary>
+Control Dv_GPnelPI.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Btn_GrbarPI">
+<summary>
+Control Btn_GrbarPI.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._lbl_ErrorAddPI">
+<summary>
+Control lbl_ErrorAddPI.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._lbl_OkAddPI">
+<summary>
+Control lbl_OkAddPI.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Dv_GrpoPnelDrcho">
+<summary>
+Control Dv_GrpoPnelDrcho.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._lbl_PnelDrcho">
+<summary>
+Control lbl_PnelDrcho.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._tblPnelDrcho">
+<summary>
+Control tblPnelDrcho.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Rtb_TtloPD">
+<summary>
+Control Rtb_TtloPD.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Rnb_AnchoPD">
+<summary>
+Control Rnb_AnchoPD.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Rnb_AnchoMxmoPD">
+<summary>
+Control Rnb_AnchoMxmoPD.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Rsw_EsFjoPD">
+<summary>
+Control Rsw_EsFjoPD.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Rcp_ClorBckgroundPD">
+<summary>
+Control Rcp_ClorBckgroundPD.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Rcb_VstaPD">
+<summary>
+Control Rcb_VstaPD.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Rcb_CmposVstaPD">
+<summary>
+Control Rcb_CmposVstaPD.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Rcb_CmposFltroVstaPD">
+<summary>
+Control Rcb_CmposFltroVstaPD.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Rsw_TneBtnesPD">
+<summary>
+Control Rsw_TneBtnesPD.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Rtb_BtnesPD">
+<summary>
+Control Rtb_BtnesPD.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._hfl_TbPD">
+<summary>
+Control hfl_TbPD.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Dv_PnePD">
+<summary>
+Control Dv_PnePD.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._lbl_lstaBtnesPD">
+<summary>
+Control lbl_lstaBtnesPD.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Rdg_BtnesPD">
+<summary>
+Control Rdg_BtnesPD.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Dv_GPnelPD">
+<summary>
+Control Dv_GPnelPD.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Btn_GrbarPD">
+<summary>
+Control Btn_GrbarPD.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._lbl_ErrorAddPD">
+<summary>
+Control lbl_ErrorAddPD.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._lbl_OkAddPD">
+<summary>
+Control lbl_OkAddPD.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Dv_GrpoPnelSprior">
+<summary>
+Control Dv_GrpoPnelSprior.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._lbl_PnelSprior">
+<summary>
+Control lbl_PnelSprior.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._tblPnelSprior">
+<summary>
+Control tblPnelSprior.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Rtb_TtloPS">
+<summary>
+Control Rtb_TtloPS.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Rnb_AltoPS">
+<summary>
+Control Rnb_AltoPS.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Rnb_AltoMxmoPS">
+<summary>
+Control Rnb_AltoMxmoPS.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Rsw_EsFjoPS">
+<summary>
+Control Rsw_EsFjoPS.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Rcp_ClorBckgroundPS">
+<summary>
+Control Rcp_ClorBckgroundPS.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Rcb_VstaPS">
+<summary>
+Control Rcb_VstaPS.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Rcb_CmposVstaPS">
+<summary>
+Control Rcb_CmposVstaPS.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Rcb_CmposFltroVstaPS">
+<summary>
+Control Rcb_CmposFltroVstaPS.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Rsw_TneBtnesPS">
+<summary>
+Control Rsw_TneBtnesPS.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Rtb_BtnesPS">
+<summary>
+Control Rtb_BtnesPS.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._hfl_TbPS">
+<summary>
+Control hfl_TbPS.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Dv_PnePS">
+<summary>
+Control Dv_PnePS.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._lbl_lstaBtnesPS">
+<summary>
+Control lbl_lstaBtnesPS.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Rdg_BtnesPS">
+<summary>
+Control Rdg_BtnesPS.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Dv_GPnelPS">
+<summary>
+Control Dv_GPnelPS.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Btn_GrbarPS">
+<summary>
+Control Btn_GrbarPS.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._lbl_ErrorAddPS">
+<summary>
+Control lbl_ErrorAddPS.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._lbl_OkAddPS">
+<summary>
+Control lbl_OkAddPS.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Dv_GrpoPnelInfrior">
+<summary>
+Control Dv_GrpoPnelInfrior.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._lbl_PnelInfrior">
+<summary>
+Control lbl_PnelInfrior.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._tblPnelInfrior">
+<summary>
+Control tblPnelInfrior.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Rtb_TtloPIn">
+<summary>
+Control Rtb_TtloPIn.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Rnb_AltoPIn">
+<summary>
+Control Rnb_AltoPIn.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Rnb_AltoMxmoPIn">
+<summary>
+Control Rnb_AltoMxmoPIn.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Rsw_EsFjoPIn">
+<summary>
+Control Rsw_EsFjoPIn.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Rcp_ClorBckgroundPIn">
+<summary>
+Control Rcp_ClorBckgroundPIn.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Rcb_VstaPIn">
+<summary>
+Control Rcb_VstaPIn.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Rcb_CmposVstaPIn">
+<summary>
+Control Rcb_CmposVstaPIn.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Rcb_CmposFltroVstaPIn">
+<summary>
+Control Rcb_CmposFltroVstaPIn.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Rsw_TneBtnesPIn">
+<summary>
+Control Rsw_TneBtnesPIn.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Rtb_BtnesPIn">
+<summary>
+Control Rtb_BtnesPIn.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._hfl_TbPIn">
+<summary>
+Control hfl_TbPIn.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Dv_PnePIn">
+<summary>
+Control Dv_PnePIn.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._lbl_lstaBtnesPIn">
+<summary>
+Control lbl_lstaBtnesPIn.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Rdg_BtnesPIn">
+<summary>
+Control Rdg_BtnesPIn.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Dv_GPnelPIn">
+<summary>
+Control Dv_GPnelPIn.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Btn_GrbarPIn">
+<summary>
+Control Btn_GrbarPIn.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._lbl_ErrorAddPIn">
+<summary>
+Control lbl_ErrorAddPIn.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._lbl_OkAddPIn">
+<summary>
+Control lbl_OkAddPIn.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._RadScriptBlock1">
+<summary>
+Control RadScriptBlock1.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._RPV_Rsmen">
+<summary>
+Control RPV_Rsmen.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._cmb_ObjtosTngbles">
+<summary>
+Control cmb_ObjtosTngbles.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._rdg_PrmtrosObjtosTngbles">
+<summary>
+Control rdg_PrmtrosObjtosTngbles.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Wnd_AddBtnes">
+<summary>
+Control Wnd_AddBtnes.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Wnd_AddBtnesInner">
+<summary>
+Control Wnd_AddBtnesInner.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._hfl_CdgoPnel">
+<summary>
+Control hfl_CdgoPnel.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._lbl_TtloAddBtnes">
+<summary>
+Control lbl_TtloAddBtnes.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._tbl_AddBtnes">
+<summary>
+Control tbl_AddBtnes.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Rtb_TxtoBton">
+<summary>
+Control Rtb_TxtoBton.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Rfv_TxtoBton">
+<summary>
+Control Rfv_TxtoBton.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Rcb_PrcdmntoBton">
+<summary>
+Control Rcb_PrcdmntoBton.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Rfv_PrcdmntoBton">
+<summary>
+Control Rfv_PrcdmntoBton.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Rcb_CECPBton">
+<summary>
+Control Rcb_CECPBton.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Rfv_CECPBton">
+<summary>
+Control Rfv_CECPBton.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Rnb_OrdenBton">
+<summary>
+Control Rnb_OrdenBton.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Rfv_OrdenBton">
+<summary>
+Control Rfv_OrdenBton.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Rbt_AddBton">
+<summary>
+Control Rbt_AddBton.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Rbt_CnclarAddBton">
+<summary>
+Control Rbt_CnclarAddBton.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Vsm_AddBton">
+<summary>
+Control Vsm_AddBton.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._lbl_ErrorAddBton">
+<summary>
+Control lbl_ErrorAddBton.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Wnd_AddDvsion">
+<summary>
+Control Wnd_AddDvsion.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Wnd_AddDvsionInner">
+<summary>
+Control Wnd_AddDvsionInner.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Lbl_TitDvsion">
+<summary>
+Control Lbl_TitDvsion.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Tbl_AddDvsion">
+<summary>
+Control Tbl_AddDvsion.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Cmb_Tblas">
+<summary>
+Control Cmb_Tblas.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Cvt_Tblas">
+<summary>
+Control Cvt_Tblas.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Cmb_CmposAyda">
+<summary>
+Control Cmb_CmposAyda.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Table2">
+<summary>
+Control Table2.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Rtb_TtloDvsion">
+<summary>
+Control Rtb_TtloDvsion.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Rfv_TtloDvsion">
+<summary>
+Control Rfv_TtloDvsion.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Rck_SloLctra">
+<summary>
+Control Rck_SloLctra.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Tbl_CheckTabs">
+<summary>
+Control Tbl_CheckTabs.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._rcb_AgrgarClmnaCheck">
+<summary>
+Control rcb_AgrgarClmnaCheck.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._rcb_EsUnTab">
+<summary>
+Control rcb_EsUnTab.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Tbl_RcbeSlccion">
+<summary>
+Control Tbl_RcbeSlccion.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Rck_RcbeSlccion">
+<summary>
+Control Rck_RcbeSlccion.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Cmb_CmposRcbeSlccion">
+<summary>
+Control Cmb_CmposRcbeSlccion.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Rfv_CmbCmposRcbeSlccion">
+<summary>
+Control Rfv_CmbCmposRcbeSlccion.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Cmb_OpDLaCualRcbeSlccion">
+<summary>
+Control Cmb_OpDLaCualRcbeSlccion.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Rfv_CmbOpDlCualRSlccion">
+<summary>
+Control Rfv_CmbOpDlCualRSlccion.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Tbl_EnviaSlccion">
+<summary>
+Control Tbl_EnviaSlccion.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Rck_EnviaSlccion">
+<summary>
+Control Rck_EnviaSlccion.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Cmb_CmposEnviaSlccion">
+<summary>
+Control Cmb_CmposEnviaSlccion.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Rfv_CmbCmposEnviaSlccion">
+<summary>
+Control Rfv_CmbCmposEnviaSlccion.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Cmb_Skins">
+<summary>
+Control Cmb_Skins.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Rfv_Skins">
+<summary>
+Control Rfv_Skins.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Label1">
+<summary>
+Control Label1.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Cvt_TxtSlect">
+<summary>
+Control Cvt_TxtSlect.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Cvt_CmbSlect">
+<summary>
+Control Cvt_CmbSlect.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Cvt_CmpltarSlect">
+<summary>
+Control Cvt_CmpltarSlect.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Cvt_TxtInsert">
+<summary>
+Control Cvt_TxtInsert.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Cvt_CmbInsert">
+<summary>
+Control Cvt_CmbInsert.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Cvt_CmpltarInsert">
+<summary>
+Control Cvt_CmpltarInsert.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Cvt_TxtUpdte">
+<summary>
+Control Cvt_TxtUpdte.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Cvt_CmbUpdte">
+<summary>
+Control Cvt_CmbUpdte.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Cvt_CmpltarUpdte">
+<summary>
+Control Cvt_CmpltarUpdte.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Cvt_TxtDlte">
+<summary>
+Control Cvt_TxtDlte.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Cvt_CmbDlte">
+<summary>
+Control Cvt_CmbDlte.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Cvt_CmpltarDlte">
+<summary>
+Control Cvt_CmpltarDlte.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Cvt_TxtSgnteD">
+<summary>
+Control Cvt_TxtSgnteD.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Cvt_CmbSgnteD">
+<summary>
+Control Cvt_CmbSgnteD.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Cvt_CmpltarSgnteD">
+<summary>
+Control Cvt_CmpltarSgnteD.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Cvt_TxtAntriorD">
+<summary>
+Control Cvt_TxtAntriorD.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Cvt_CmbAntriorD">
+<summary>
+Control Cvt_CmbAntriorD.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Cvt_CmpltarAntriorD">
+<summary>
+Control Cvt_CmpltarAntriorD.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Cvt_TxtGrbarD">
+<summary>
+Control Cvt_TxtGrbarD.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Cvt_CmbGrbarD">
+<summary>
+Control Cvt_CmbGrbarD.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Cvt_CmpltarGrbarD">
+<summary>
+Control Cvt_CmpltarGrbarD.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Rts_OpcnesAccion">
+<summary>
+Control Rts_OpcnesAccion.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._rmp_OpcnesAccion">
+<summary>
+Control rmp_OpcnesAccion.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._rpv_OpSlect">
+<summary>
+Control rpv_OpSlect.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Rsp_ROpSlect">
+<summary>
+Control Rsp_ROpSlect.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._rpn_ROpSlectBtn">
+<summary>
+Control rpn_ROpSlectBtn.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Rtb_ASlect">
+<summary>
+Control Rtb_ASlect.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._rpn_ROpSlectSntncias">
+<summary>
+Control rpn_ROpSlectSntncias.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Rtb_Slect">
+<summary>
+Control Rtb_Slect.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Dv_ParamSlect">
+<summary>
+Control Dv_ParamSlect.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Cmb_Slect">
+<summary>
+Control Cmb_Slect.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Rdg_CmboSlect">
+<summary>
+Control Rdg_CmboSlect.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._rpv_OpInsert">
+<summary>
+Control rpv_OpInsert.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Rsp_ROpInsert">
+<summary>
+Control Rsp_ROpInsert.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._rpn_ROpInsertBtn">
+<summary>
+Control rpn_ROpInsertBtn.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Rtb_AInsrt">
+<summary>
+Control Rtb_AInsrt.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._rpn_ROpInsertSntncias">
+<summary>
+Control rpn_ROpInsertSntncias.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Rtb_Insert">
+<summary>
+Control Rtb_Insert.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Dv_ParamInsert">
+<summary>
+Control Dv_ParamInsert.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Cmb_Insert">
+<summary>
+Control Cmb_Insert.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Rdg_CmboInsert">
+<summary>
+Control Rdg_CmboInsert.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._rpv_OpUpdte">
+<summary>
+Control rpv_OpUpdte.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Rsp_ROpUpdte">
+<summary>
+Control Rsp_ROpUpdte.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._rpn_ROpUpdteBtn">
+<summary>
+Control rpn_ROpUpdteBtn.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Rtb_AUpdte">
+<summary>
+Control Rtb_AUpdte.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._rpn_ROpUpdteSntncias">
+<summary>
+Control rpn_ROpUpdteSntncias.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Rtb_Updte">
+<summary>
+Control Rtb_Updte.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Dv_ParamUpdte">
+<summary>
+Control Dv_ParamUpdte.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Cmb_Updte">
+<summary>
+Control Cmb_Updte.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Rdg_CmboUpdte">
+<summary>
+Control Rdg_CmboUpdte.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._rpv_OpDlte">
+<summary>
+Control rpv_OpDlte.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Rsp_ROpDlte">
+<summary>
+Control Rsp_ROpDlte.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._rpn_ROpDlteBtn">
+<summary>
+Control rpn_ROpDlteBtn.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Rtb_ADlte">
+<summary>
+Control Rtb_ADlte.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._rpn_ROpDlteSntncias">
+<summary>
+Control rpn_ROpDlteSntncias.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Rtb_Dlte">
+<summary>
+Control Rtb_Dlte.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Dv_ParamDlte">
+<summary>
+Control Dv_ParamDlte.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Cmb_Dlte">
+<summary>
+Control Cmb_Dlte.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Rdg_CmboDlte">
+<summary>
+Control Rdg_CmboDlte.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._rpv_OpSgnte">
+<summary>
+Control rpv_OpSgnte.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Rsp_ROpSgnte">
+<summary>
+Control Rsp_ROpSgnte.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._rpn_ROpSgnteBtn">
+<summary>
+Control rpn_ROpSgnteBtn.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Rtb_ASgnteD">
+<summary>
+Control Rtb_ASgnteD.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._rpn_ROpSgnteSntncias">
+<summary>
+Control rpn_ROpSgnteSntncias.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Dv_TextSgnteD">
+<summary>
+Control Dv_TextSgnteD.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Lbl_SgnteD">
+<summary>
+Control Lbl_SgnteD.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Rtb_SgnteD">
+<summary>
+Control Rtb_SgnteD.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Dv_ParamSgnteD">
+<summary>
+Control Dv_ParamSgnteD.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Cmb_SgnteD">
+<summary>
+Control Cmb_SgnteD.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Rdg_CmboSgnteD">
+<summary>
+Control Rdg_CmboSgnteD.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._rpv_OpAntrior">
+<summary>
+Control rpv_OpAntrior.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Rsp_ROpAntrior">
+<summary>
+Control Rsp_ROpAntrior.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._rpn_ROpAntriorBtn">
+<summary>
+Control rpn_ROpAntriorBtn.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Rtb_AAntriorD">
+<summary>
+Control Rtb_AAntriorD.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._rpn_ROpAntriorSntncias">
+<summary>
+Control rpn_ROpAntriorSntncias.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Dv_TextAntriorD">
+<summary>
+Control Dv_TextAntriorD.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Lbl_AntriorD">
+<summary>
+Control Lbl_AntriorD.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Rtb_AntriorD">
+<summary>
+Control Rtb_AntriorD.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Dv_ParamAntriorD">
+<summary>
+Control Dv_ParamAntriorD.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Cmb_AntriorD">
+<summary>
+Control Cmb_AntriorD.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Rdg_CmboAntriorD">
+<summary>
+Control Rdg_CmboAntriorD.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._rpv_OpGrbar">
+<summary>
+Control rpv_OpGrbar.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Rsp_ROpGrbar">
+<summary>
+Control Rsp_ROpGrbar.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._rpn_ROpGrbarBtn">
+<summary>
+Control rpn_ROpGrbarBtn.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Rtb_AGrbarD">
+<summary>
+Control Rtb_AGrbarD.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._rpn_ROpGrbarSntncias">
+<summary>
+Control rpn_ROpGrbarSntncias.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Dv_TextGrbarD">
+<summary>
+Control Dv_TextGrbarD.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Lbl_GrbarD">
+<summary>
+Control Lbl_GrbarD.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Rtb_GrbarD">
+<summary>
+Control Rtb_GrbarD.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Dv_ParamGrbarD">
+<summary>
+Control Dv_ParamGrbarD.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Cmb_GrbarD">
+<summary>
+Control Cmb_GrbarD.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Rdg_CmboGrbarD">
+<summary>
+Control Rdg_CmboGrbarD.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Btn_AceptarAddDvsion">
+<summary>
+Control Btn_AceptarAddDvsion.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Btn_CancelarAddDvsion">
+<summary>
+Control Btn_CancelarAddDvsion.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Vsm_AddDvsion">
+<summary>
+Control Vsm_AddDvsion.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Lbl_ErrorAddDvsion">
+<summary>
+Control Lbl_ErrorAddDvsion.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Wnd_DlteDvsion">
+<summary>
+Control Wnd_DlteDvsion.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Wnd_DlteDvsionInner">
+<summary>
+Control Wnd_DlteDvsionInner.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Lbl_TtloElmnarDvsion">
+<summary>
+Control Lbl_TtloElmnarDvsion.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Lbl_DtlleElmanrDvsion">
+<summary>
+Control Lbl_DtlleElmanrDvsion.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Tbl_ElmnarDvsion">
+<summary>
+Control Tbl_ElmnarDvsion.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Rbt_OkElmnarDvsion">
+<summary>
+Control Rbt_OkElmnarDvsion.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Rbt_CnclarElmnarDvsion">
+<summary>
+Control Rbt_CnclarElmnarDvsion.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Lbl_ErrorDlteDvsion">
+<summary>
+Control Lbl_ErrorDlteDvsion.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Wnd_CmpltarPrmtros">
+<summary>
+Control Wnd_CmpltarPrmtros.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Wnd_CmpltarPrmtrosInner">
+<summary>
+Control Wnd_CmpltarPrmtrosInner.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Lbl_TtloCmpltarPrmtros">
+<summary>
+Control Lbl_TtloCmpltarPrmtros.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Tbl_CmpltarPrmtros">
+<summary>
+Control Tbl_CmpltarPrmtros.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Tbx_ESCmpltar">
+<summary>
+Control Tbx_ESCmpltar.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Tbx_PrmtroCmpltar">
+<summary>
+Control Tbx_PrmtroCmpltar.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Cmb_TpoVlor">
+<summary>
+Control Cmb_TpoVlor.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Cmb_TpoPrmtro">
+<summary>
+Control Cmb_TpoPrmtro.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Cvt_cmbTpoVlor">
+<summary>
+Control Cvt_cmbTpoVlor.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Cmb_VlorCmpltar">
+<summary>
+Control Cmb_VlorCmpltar.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Txb_VlorCmpltar">
+<summary>
+Control Txb_VlorCmpltar.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Cmb_CmpoHrddo">
+<summary>
+Control Cmb_CmpoHrddo.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Rfv_cmbVlorCmpltar">
+<summary>
+Control Rfv_cmbVlorCmpltar.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Rfv_TxtVlorCmpltar">
+<summary>
+Control Rfv_TxtVlorCmpltar.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Rfv_cmbCmpoHrddo">
+<summary>
+Control Rfv_cmbCmpoHrddo.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Btn_CmpltarPrmtro">
+<summary>
+Control Btn_CmpltarPrmtro.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Btn_CnclarCompltar">
+<summary>
+Control Btn_CnclarCompltar.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Vsm_CmpltarPrmtro">
+<summary>
+Control Vsm_CmpltarPrmtro.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Lbl_ErrorCmpltarPrmtro">
+<summary>
+Control Lbl_ErrorCmpltarPrmtro.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Wnd_Cmpos">
+<summary>
+Control Wnd_Cmpos.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Wnd_CmposInner">
+<summary>
+Control Wnd_CmposInner.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Lbl_TitCmpos">
+<summary>
+Control Lbl_TitCmpos.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Tbl_Campos">
+<summary>
+Control Tbl_Campos.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Cmb_Campos">
+<summary>
+Control Cmb_Campos.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Rfv_CmbCampos">
+<summary>
+Control Rfv_CmbCampos.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Rtb_Etqta">
+<summary>
+Control Rtb_Etqta.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Rfv_Etqta">
+<summary>
+Control Rfv_Etqta.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Rnt_MLngtud">
+<summary>
+Control Rnt_MLngtud.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Rfv_MLngtud">
+<summary>
+Control Rfv_MLngtud.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Cvt_MLngtud">
+<summary>
+Control Cvt_MLngtud.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Rsw_Mstrar">
+<summary>
+Control Rsw_Mstrar.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Cmb_TposCmpos">
+<summary>
+Control Cmb_TposCmpos.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Ctv_TposCmpos">
+<summary>
+Control Ctv_TposCmpos.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Rtb_RtaMltmdia">
+<summary>
+Control Rtb_RtaMltmdia.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Rfv_RtaMltmdia">
+<summary>
+Control Rfv_RtaMltmdia.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Cmb_TpoAlncion">
+<summary>
+Control Cmb_TpoAlncion.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Rfv_TpoAlncion">
+<summary>
+Control Rfv_TpoAlncion.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Rtb_FrmtoEstndar">
+<summary>
+Control Rtb_FrmtoEstndar.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Rfv_FrmtoEstndar">
+<summary>
+Control Rfv_FrmtoEstndar.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Rnt_OrdenCmpo">
+<summary>
+Control Rnt_OrdenCmpo.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Rfv_OrdenCmpo">
+<summary>
+Control Rfv_OrdenCmpo.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Cvt_OrdenCmpo">
+<summary>
+Control Cvt_OrdenCmpo.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Rsw_Rlcndo">
+<summary>
+Control Rsw_Rlcndo.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Rsw_PrmteNlos">
+<summary>
+Control Rsw_PrmteNlos.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Rcb_TpoRlcion">
+<summary>
+Control Rcb_TpoRlcion.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Rfv_TpoRlcion">
+<summary>
+Control Rfv_TpoRlcion.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Cmb_TblaRlcnda">
+<summary>
+Control Cmb_TblaRlcnda.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Cvt_TblaRlcnda">
+<summary>
+Control Cvt_TblaRlcnda.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Cmb_CmpoRlcndo">
+<summary>
+Control Cmb_CmpoRlcndo.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Rfv_CmpoRlcndo">
+<summary>
+Control Rfv_CmpoRlcndo.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Cmb_DscrRlcndo">
+<summary>
+Control Cmb_DscrRlcndo.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Rfv_DscrRlcndo">
+<summary>
+Control Rfv_DscrRlcndo.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Cmb_TblaEspcial">
+<summary>
+Control Cmb_TblaEspcial.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Rfv_TblaEspcial">
+<summary>
+Control Rfv_TblaEspcial.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Cmb_CmpoRlcndoTE">
+<summary>
+Control Cmb_CmpoRlcndoTE.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Rfv_CmpoRlcndoTE">
+<summary>
+Control Rfv_CmpoRlcndoTE.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Txb_VrCmpoRlcndoTE">
+<summary>
+Control Txb_VrCmpoRlcndoTE.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Rfv_VrCmpoRlcndoTE">
+<summary>
+Control Rfv_VrCmpoRlcndoTE.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Cmb_TblaCmposRlcndosE">
+<summary>
+Control Cmb_TblaCmposRlcndosE.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Rfv_TblaCmposRlcndosE">
+<summary>
+Control Rfv_TblaCmposRlcndosE.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Cmb_CmpoRlcndoTCR">
+<summary>
+Control Cmb_CmpoRlcndoTCR.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Rfv_CmpoRlcndoTCR">
+<summary>
+Control Rfv_CmpoRlcndoTCR.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Cmb_DscrRlcndoTE">
+<summary>
+Control Cmb_DscrRlcndoTE.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Rfv_DscrRlcndoTE">
+<summary>
+Control Rfv_DscrRlcndoTE.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Cmb_CmpoEnviarTE">
+<summary>
+Control Cmb_CmpoEnviarTE.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Rfv_CmpoEnviarTE">
+<summary>
+Control Rfv_CmpoEnviarTE.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Cmb_CmpoFltrdo">
+<summary>
+Control Cmb_CmpoFltrdo.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Rfv_CmpoFltrdo">
+<summary>
+Control Rfv_CmpoFltrdo.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Txb_VrCmpoFltrdo">
+<summary>
+Control Txb_VrCmpoFltrdo.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Rfv_VrCmpoFltrdo">
+<summary>
+Control Rfv_VrCmpoFltrdo.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Rsw_EsCmboHjo">
+<summary>
+Control Rsw_EsCmboHjo.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Cmb_CmboPdre">
+<summary>
+Control Cmb_CmboPdre.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Rfv_CmboPdre">
+<summary>
+Control Rfv_CmboPdre.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Cmb_CmpoRlcionHjo">
+<summary>
+Control Cmb_CmpoRlcionHjo.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Csv_CmpoRlcionHjo">
+<summary>
+Control Csv_CmpoRlcionHjo.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Btn_AddCmpos">
+<summary>
+Control Btn_AddCmpos.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Btn_CnclarAddCmpos">
+<summary>
+Control Btn_CnclarAddCmpos.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Lbl_ErrorAddCmpos">
+<summary>
+Control Lbl_ErrorAddCmpos.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Wnd_Vldcnes">
+<summary>
+Control Wnd_Vldcnes.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Wnd_Vldcnes_Inner">
+<summary>
+Control Wnd_Vldcnes_Inner.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Lbl_TtloVldcnes">
+<summary>
+Control Lbl_TtloVldcnes.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Tbl_Vldcnes">
+<summary>
+Control Tbl_Vldcnes.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Cmb_TposVldcion">
+<summary>
+Control Cmb_TposVldcion.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Ctv_TposVldcion">
+<summary>
+Control Ctv_TposVldcion.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Rnt_VlorMnmo">
+<summary>
+Control Rnt_VlorMnmo.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Rfv_VlorMnmo">
+<summary>
+Control Rfv_VlorMnmo.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Rnt_VlorMxmo">
+<summary>
+Control Rnt_VlorMxmo.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Rfv_VlorMxmo">
+<summary>
+Control Rfv_VlorMxmo.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Cmb_TpoCmprcion">
+<summary>
+Control Cmb_TpoCmprcion.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Ctv_TpoCmprcion">
+<summary>
+Control Ctv_TpoCmprcion.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Rnt_VlorXaCmprar">
+<summary>
+Control Rnt_VlorXaCmprar.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Rfv_VlorXaCmprar">
+<summary>
+Control Rfv_VlorXaCmprar.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Cmb_TpoDto">
+<summary>
+Control Cmb_TpoDto.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Rfv_TpoDto">
+<summary>
+Control Rfv_TpoDto.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Cmb_Fncnes">
+<summary>
+Control Cmb_Fncnes.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Rfv_Fncnes">
+<summary>
+Control Rfv_Fncnes.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Rtb_MnsjeError">
+<summary>
+Control Rtb_MnsjeError.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Rfv_MnsjeError">
+<summary>
+Control Rfv_MnsjeError.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Btn_AddVldcnes">
+<summary>
+Control Btn_AddVldcnes.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Btn_CnclarVldcnes">
+<summary>
+Control Btn_CnclarVldcnes.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Vsm_Vldcnes">
+<summary>
+Control Vsm_Vldcnes.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Lbl_ErrorVldcnes">
+<summary>
+Control Lbl_ErrorVldcnes.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._SqlD_Skins">
+<summary>
+Control SqlD_Skins.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._SqlD_Tblas">
+<summary>
+Control SqlD_Tblas.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._SqlD_Opcnes">
+<summary>
+Control SqlD_Opcnes.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._SqlD_Opcnes2">
+<summary>
+Control SqlD_Opcnes2.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._SqlD_Clntes">
+<summary>
+Control SqlD_Clntes.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._SqlD_Prcdmntos">
+<summary>
+Control SqlD_Prcdmntos.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._SqlD_ParametrosSelect">
+<summary>
+Control SqlD_ParametrosSelect.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._SqlD_ParametrosInsert">
+<summary>
+Control SqlD_ParametrosInsert.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._SqlD_ParametrosUpdte">
+<summary>
+Control SqlD_ParametrosUpdte.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._SqlD_ParametrosDlte">
+<summary>
+Control SqlD_ParametrosDlte.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._SqlD_ParametrosSgnteD">
+<summary>
+Control SqlD_ParametrosSgnteD.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._SqlD_ParametrosAntriorD">
+<summary>
+Control SqlD_ParametrosAntriorD.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._SqlD_ParametrosGrbarD">
+<summary>
+Control SqlD_ParametrosGrbarD.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._SqlD_LstaCmpos">
+<summary>
+Control SqlD_LstaCmpos.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._SqlD_LstaCmposHrddos">
+<summary>
+Control SqlD_LstaCmposHrddos.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._SqlD_LstaCmposRlcndos">
+<summary>
+Control SqlD_LstaCmposRlcndos.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._SqlD_LstaCmposAyda">
+<summary>
+Control SqlD_LstaCmposAyda.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._SqlD_LstaCmposRlcndos2">
+<summary>
+Control SqlD_LstaCmposRlcndos2.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._SqlD_LstaCmposRlcndos3">
+<summary>
+Control SqlD_LstaCmposRlcndos3.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._SqlD_TposCmpos">
+<summary>
+Control SqlD_TposCmpos.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._SqlD_TposVldcion">
+<summary>
+Control SqlD_TposVldcion.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._SqlD_TposCmprcion">
+<summary>
+Control SqlD_TposCmprcion.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._SqlD_TposDto">
+<summary>
+Control SqlD_TposDto.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._SqlD_Fncnes">
+<summary>
+Control SqlD_Fncnes.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._SqlD_TposCmposAuto">
+<summary>
+Control SqlD_TposCmposAuto.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._SqlD_OpcnesCrdas">
+<summary>
+Control SqlD_OpcnesCrdas.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._SqlD_ObjtosTngbles">
+<summary>
+Control SqlD_ObjtosTngbles.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._SqlD_PrmtrosRsmen">
+<summary>
+Control SqlD_PrmtrosRsmen.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Dv_GrpoHfl">
+<summary>
+Control Dv_GrpoHfl.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Hfl_CdgoDvsion">
+<summary>
+Control Hfl_CdgoDvsion.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Hfl_CdgoVldcionCmpo">
+<summary>
+Control Hfl_CdgoVldcionCmpo.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Hfl_CdgoCmpoDvsion">
+<summary>
+Control Hfl_CdgoCmpoDvsion.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Hfl_CdgoUsrio">
+<summary>
+Control Hfl_CdgoUsrio.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Hfl_AQPrtnce">
+<summary>
+Control Hfl_AQPrtnce.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._Hfl_TpoAccion">
+<summary>
+Control Hfl_TpoAccion.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._SqlD_GrposPnles">
+<summary>
+Control SqlD_GrposPnles.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._SqlD_Vstas">
+<summary>
+Control SqlD_Vstas.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._SqlD_CmposVstaPI">
+<summary>
+Control SqlD_CmposVstaPI.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._SqlD_CmposVstaPD">
+<summary>
+Control SqlD_CmposVstaPD.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._SqlD_CmposVstaPS">
+<summary>
+Control SqlD_CmposVstaPS.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._SqlD_CmposVstaPIn">
+<summary>
+Control SqlD_CmposVstaPIn.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._SqlD_CmposFltroVsta">
+<summary>
+Control SqlD_CmposFltroVsta.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._SqlD_BtnesPnelIzqrdo">
+<summary>
+Control SqlD_BtnesPnelIzqrdo.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._SqlD_BtnesPnelDrcho">
+<summary>
+Control SqlD_BtnesPnelDrcho.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._SqlD_BtnesPnelSprior">
+<summary>
+Control SqlD_BtnesPnelSprior.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._SqlD_BtnesPnelInfrior">
+<summary>
+Control SqlD_BtnesPnelInfrior.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._SqlD_TposAlncion">
+<summary>
+Control SqlD_TposAlncion.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmAdmonOAtmtcas._SqlD_CmbosPadres">
+<summary>
+Control SqlD_CmbosPadres.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmClntes._RAMproxy1">
+<summary>
+Control RAMproxy1.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmClntes._lbl_Titulo">
+<summary>
+Control lbl_Titulo.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmClntes._Rgd_Clientes">
+<summary>
+Control Rgd_Clientes.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmClntes._SQLD_Clientes">
+<summary>
+Control SQLD_Clientes.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmClntes._Wnd_AddEditClnte">
+<summary>
+Control Wnd_AddEditClnte.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmClntes._Wnd_AddEditClnteInner">
+<summary>
+Control Wnd_AddEditClnteInner.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmClntes._Lbl_AddEditClnte">
+<summary>
+Control Lbl_AddEditClnte.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmClntes._hfl_CdgoClnte">
+<summary>
+Control hfl_CdgoClnte.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmClntes._hfl_TpoAccion">
+<summary>
+Control hfl_TpoAccion.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmClntes._Tbl_Clntes">
+<summary>
+Control Tbl_Clntes.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmClntes._Rtb_NClnte">
+<summary>
+Control Rtb_NClnte.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmClntes._Rfv_NClnte">
+<summary>
+Control Rfv_NClnte.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmClntes._Rtb_NSrvdor">
+<summary>
+Control Rtb_NSrvdor.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmClntes._Rfv_NSrvdor">
+<summary>
+Control Rfv_NSrvdor.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmClntes._Rtb_NDBse">
+<summary>
+Control Rtb_NDBse.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmClntes._Rfv_NDBse">
+<summary>
+Control Rfv_NDBse.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmClntes._Rtb_Login">
+<summary>
+Control Rtb_Login.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmClntes._Rfv_Login">
+<summary>
+Control Rfv_Login.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmClntes._Rtb_PWD">
+<summary>
+Control Rtb_PWD.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmClntes._Rfv_PWD">
+<summary>
+Control Rfv_PWD.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmClntes._Rtb_TUsrios">
+<summary>
+Control Rtb_TUsrios.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmClntes._Rfv_TUsrios">
+<summary>
+Control Rfv_TUsrios.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmClntes._Rdp_VldaHsta">
+<summary>
+Control Rdp_VldaHsta.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmClntes._Rfv_VldaHsta">
+<summary>
+Control Rfv_VldaHsta.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmClntes._Rbt_CAddEditClnte">
+<summary>
+Control Rbt_CAddEditClnte.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmClntes._Rbt_AddEditClnte">
+<summary>
+Control Rbt_AddEditClnte.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmClntes._Vsm_Clnte">
+<summary>
+Control Vsm_Clnte.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmClntes._lblErrorClnte">
+<summary>
+Control lblErrorClnte.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmCmbiarPWD._RAMproxy1">
+<summary>
+Control RAMproxy1.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmCmbiarPWD._RadAjaxLoadingPanel1">
+<summary>
+Control RadAjaxLoadingPanel1.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmCmbiarPWD._ChangePassword1">
+<summary>
+Control ChangePassword1.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmCPrgntaRspsta._RAMproxy1">
+<summary>
+Control RAMproxy1.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmCPrgntaRspsta._RadAjaxLoadingPanel1">
+<summary>
+Control RadAjaxLoadingPanel1.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmCPrgntaRspsta._pnl_Vistas">
+<summary>
+Control pnl_Vistas.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmCPrgntaRspsta._lbl_DatosBasicos">
+<summary>
+Control lbl_DatosBasicos.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmCPrgntaRspsta._Table1">
+<summary>
+Control Table1.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmCPrgntaRspsta._lbl_PswAnterior">
+<summary>
+Control lbl_PswAnterior.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmCPrgntaRspsta._txb_CurrentPw">
+<summary>
+Control txb_CurrentPw.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmCPrgntaRspsta._rfv_PswAnterior">
+<summary>
+Control rfv_PswAnterior.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmCPrgntaRspsta._lbl_QstNew">
+<summary>
+Control lbl_QstNew.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmCPrgntaRspsta._txb_QstNew">
+<summary>
+Control txb_QstNew.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmCPrgntaRspsta._rfv_PswNuevo">
+<summary>
+Control rfv_PswNuevo.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmCPrgntaRspsta._lbl_RspNew">
+<summary>
+Control lbl_RspNew.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmCPrgntaRspsta._txb_RspNew">
+<summary>
+Control txb_RspNew.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmCPrgntaRspsta._rfv_RspNew">
+<summary>
+Control rfv_RspNew.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmCPrgntaRspsta._lbl_RspConf">
+<summary>
+Control lbl_RspConf.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmCPrgntaRspsta._txb_RspConf">
+<summary>
+Control txb_RspConf.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmCPrgntaRspsta._rfv_RspConf">
+<summary>
+Control rfv_RspConf.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmCPrgntaRspsta._ResponseCompare">
+<summary>
+Control ResponseCompare.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmCPrgntaRspsta._lbl_Errores">
+<summary>
+Control lbl_Errores.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmCPrgntaRspsta._vs_Errores">
+<summary>
+Control vs_Errores.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmCPrgntaRspsta._Btn_CambiarPrRes">
+<summary>
+Control Btn_CambiarPrRes.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmCPrgntaRspsta._Btn_CancelPrRes">
+<summary>
+Control Btn_CancelPrRes.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmPrncpal._Link4">
+<summary>
+Control Link4.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmPrncpal._Link5">
+<summary>
+Control Link5.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmPrncpal._RadStyleSheetManager1">
+<summary>
+Control RadStyleSheetManager1.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmPrncpal._ContentPlaceHolder2">
+<summary>
+Control ContentPlaceHolder2.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmPrncpal._form1">
+<summary>
+Control form1.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmPrncpal._RadScriptManager1">
+<summary>
+Control RadScriptManager1.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmPrncpal._RadAjaxM1">
+<summary>
+Control RadAjaxM1.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmPrncpal._RadSkinManager1">
+<summary>
+Control RadSkinManager1.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmPrncpal._dw">
+<summary>
+Control dw.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmPrncpal._dh">
+<summary>
+Control dh.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmPrncpal._RadMenu1">
+<summary>
+Control RadMenu1.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmPrncpal._rfd_Dcrtor">
+<summary>
+Control rfd_Dcrtor.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmPrncpal._ContentPlaceHolder1">
+<summary>
+Control ContentPlaceHolder1.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmPrncpal._RadMenu2">
+<summary>
+Control RadMenu2.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmPrncpal._Image2">
+<summary>
+Control Image2.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmPrncpal._Image1">
+<summary>
+Control Image1.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmURgstrdo._RAMproxy1">
+<summary>
+Control RAMproxy1.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmURgstrdo._pnl_Bienvenida">
+<summary>
+Control pnl_Bienvenida.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmURgstrdo._lbl_Bienvenido">
+<summary>
+Control lbl_Bienvenido.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmURgstrdo._lbl_Persona">
+<summary>
+Control lbl_Persona.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.frmURgstrdo._Btn_AceptarBienvenida">
+<summary>
+Control Btn_AceptarBienvenida.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.Login._Link1">
+<summary>
+Control Link1.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.Login._Link2">
+<summary>
+Control Link2.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.Login._form1">
+<summary>
+Control form1.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.Login._RadScriptManager1">
+<summary>
+Control RadScriptManager1.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.Login._Login1">
+<summary>
+Control Login1.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.Login._lbl_prueba">
+<summary>
+Control lbl_prueba.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.RcprarPWD._Link1">
+<summary>
+Control Link1.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.RcprarPWD._Link2">
+<summary>
+Control Link2.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.RcprarPWD._form1">
+<summary>
+Control form1.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.RcprarPWD._RadScriptManager1">
+<summary>
+Control RadScriptManager1.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+<member name="F:AdminERP.RcprarPWD._PsswRcvry">
+<summary>
+Control PsswRcvry.
+</summary>
+<remarks>
+Campo generado automáticamente.
+Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+</remarks>
+</member>
+</members>
+</doc>
